@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系統啟動 | 糖尿病共照網</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 to-slate-800 min-h-screen flex items-center justify-center p-6">
+
+    <div class="max-w-4xl w-full">
+        <div class="text-center mb-12">
+            <div class="inline-block p-4 bg-blue-500/10 rounded-2xl mb-4 border border-blue-500/20">
+                <i class="fa-solid fa-notes-medical text-5xl text-blue-400"></i>
+            </div>
+            <h1 class="text-4xl font-black text-white tracking-tight italic">SMART <span class="text-blue-400 text-not-italic font-light">on</span> FHIR</h1>
+            <p class="text-slate-400 mt-2 font-mono text-sm uppercase tracking-widest">Diabetes Management Gateway</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="bg-slate-800/50 backdrop-blur-md p-8 rounded-3xl border border-slate-700 hover:border-blue-500/50 transition-all group shadow-2xl">
+                <div class="flex items-center space-x-4 mb-6">
+                    <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white shadow-lg">
+                        <i class="fa-solid fa-user-md text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold text-white">臨床醫師入口</h2>
+                        <p class="text-xs text-slate-500">Clinical Dashboard Launch</p>
+                    </div>
+                </div>
+                
+                <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+                    此模式將模擬從 HIS 系統啟動，並自動連結至衛福部沙盒進行數據交換與 CDS 決策支援。
+                </p>
+
+                <a href="index.html" class="block w-full bg-blue-600 hover:bg-blue-500 text-white text-center py-4 rounded-xl font-bold transition-all transform hover:-translate-y-1 shadow-lg shadow-blue-600/20">
+                    啟動 App (Launch Patient-View)
+                </a>
+            </div>
+
+            <div class="bg-slate-800/30 backdrop-blur-md p-8 rounded-3xl border border-slate-700/50 opacity-80">
+                <div class="flex items-center space-x-4 mb-6 text-slate-500">
+                    <div class="w-12 h-12 bg-slate-700 rounded-xl flex items-center justify-center text-slate-400">
+                        <i class="fa-solid fa-database text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold">數據管理中心</h2>
+                        <p class="text-xs italic underline cursor-pointer">Sandbox: thas.mohw.gov.tw</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-3 mb-8">
+                    <div class="flex justify-between text-xs text-slate-500 font-mono">
+                        <span>FHIR Server Status:</span>
+                        <span class="text-green-500">CONNECTED</span>
+                    </div>
+                    <div class="flex justify-between text-xs text-slate-500 font-mono">
+                        <span>Auth Context:</span>
+                        <span>Patient/*.read</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700/50 text-slate-500 text-center py-4 rounded-xl font-bold cursor-not-allowed">
+                    管理功能 (Coming Soon)
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="mt-12 text-center text-slate-600 text-xs">
+            <p>© 2026 糖尿病共照網品質監測系統 | Powered by FHIR R4</p>
+            <p class="mt-2 font-mono">Redirecting via OAuth2 if scopes are set...</p>
+        </footer>
+    </div>
+
+</body>
+</html>
